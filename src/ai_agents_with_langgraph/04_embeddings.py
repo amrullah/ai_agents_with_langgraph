@@ -1,3 +1,6 @@
+"""
+https://amrullah.github.io/#/page/ai%20agents%20rag%20langchain%20langgraph%2Fsection%203%20(rag%20basics)
+"""
 from langchain_openai import OpenAIEmbeddings
 import numpy as np
 
